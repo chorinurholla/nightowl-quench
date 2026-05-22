@@ -1,0 +1,67 @@
+:root {
+  --bg: #0a0a0f;
+  --card: rgba(255,255,255,0.025);
+  --card-sel: rgba(212,175,85,0.08);
+  --gold: #d4af55;
+  --gold-dark: #b8943a;
+  --gold-subtle: rgba(212,175,85,0.06);
+  --text: #e8e4dc;
+  --muted: #8a8579;
+  --dim: #5a5650;
+  --border: rgba(255,255,255,0.06);
+  --border-gold: rgba(212,175,85,0.3);
+  --green: #4ade80;
+  --purple: #9a8ec2;
+  --red: #f87171;
+  --blue: #60a5fa;
+  --orange: #fb923c;
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+input::placeholder {
+  color: var(--dim);
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.7);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1); }
+}
